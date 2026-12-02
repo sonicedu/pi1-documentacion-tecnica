@@ -1,9 +1,4 @@
 structure:
   - title: Introducción
     path: README.md
-  - title: Arquitectura
-    path: docs/architecture.md
-  - title: Despliegue
-    path: docs/deployment.md
-  - title: Manual o API
-    path: docs/user_manual.md
+
